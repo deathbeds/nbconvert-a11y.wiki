@@ -1,1 +1,8 @@
-Welcome to the nbconvert-a11y wiki!
+the project establishes accessible authoring practices for the html representation of computational notebooks. notebooks are extremely, common user interfaces without any accessibility foundations; they are inaccessible to assistive technology users. generally, notebook interfaces are anti-patterns and this thorough exploration of notebook accessibility provides redress.
+
+first and foremost, notebooks are literacy tools, they encourage both reading and writing skills. a lot of notebook development has been focused on snazzy, interactive writing features which in turn neglected that development in the reading qualities of the same document. notebook users can attest to gaining literacy through use, but the lack of accessibility considerations means that this experience is limited to abled users.
+
+the `nbconvert-a11y` spun out of the notebooks for all project. these projects are successful because the design decisions begin with accessibility and include affected disabled people. the dual mission of literacy and accessibility provide non-technical constraints to answer our technical questions. this is good because technology rarely fixes technology.
+
+we view literacy acquisition through the lens of technical disability. within a discipline, not knowing or lacking language is a technical disability and learning is a therapy. we must learn to discover information about people, places, and things; further, we learn to language to ask better questions. literacy journeys begin with a need for access and, more generally, accessibility. these are the motivations for accessible html authoring practices for computational notebooks. this is where the literacy journey will begin for most abled and disabled people. 
+
