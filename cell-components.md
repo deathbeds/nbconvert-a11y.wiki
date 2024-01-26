@@ -6,13 +6,13 @@ and the cell type determines the visual, audible, and tactile features of the ce
 
 ## cell number
 
-by default, the cell number is shown as a label for entire cell.
+> by default, the cell number is shown as a label for the entire cell.
 
-the cell number is controlled by the ordinal possible in the sequence of cells. users will NOT change this value manually therefore it is NOT a form element. the best semantics for a the cell number are either an `a`nchor tag or a `label`.
+the cell number is the ordinal number in the sequence of cells. users will NOT change this value manually therefore it is NOT a form element. the best semantics for a the cell number are either an `a`nchor tag or a `label`.
 
 ## cell type
 
-by default, the cell type component is hidden, but the cell type is visually apparent and audibly announced. 
+> by default, the cell type component is hidden, but the cell type is visually apparent and audibly announced. 
 
 the cell type is an enumerated choice defined by the notebook format schema. jupyter notebooks have markdown, code, and raw cells. 
 
@@ -38,11 +38,8 @@ cell metadata is held in a `dialog`.
 
 > by default, cell outputs are shown for code cells containing more than one or more outputs and the number of outputs is always verbally announced.
 
-hidden by default
-
 ## cell execution count
 
 > by default, cell execution counts are shown for executed code cells
-
 
 ## cell attachments
