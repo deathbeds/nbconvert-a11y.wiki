@@ -11,3 +11,5 @@ executed cells indicate that the document is stateful. there are varying states 
   partial execution state means some of the code cells have been executed. in effect, this creates a partially completed composite form.
 
 * out-of-order/unordered execution
+
+it is important to identify the state of notebook or cell. anytime these states can be visually inferred they must be audibly announced. it may take significantly longer for an assistive tech user that they are observing a notebook that may have hidden state.
