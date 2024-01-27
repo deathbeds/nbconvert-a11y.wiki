@@ -12,16 +12,20 @@ a notebook is an aggregate of cells, they carry state implicit through the order
 * out-of-order/unordered execution
 * partial execution
 
-## ordered execution
+### ordered execution
 
 ordered execution means that a notebook can "restart and run all".
 notebooks have the most veracity when the code cell execution count is monotonically increasing.
 
-### dirty execution
+#### dirty execution
 
 dirty execution means that a cell has been executed while the input has been changed since. 
 it is not currently possible to identify dirty execution, but it should be otherwise it is possible
 to publish duplicitous content.
+
+### out-of-order execution
+
+### partial execution
 
 ## notebook state and accessibility
 
