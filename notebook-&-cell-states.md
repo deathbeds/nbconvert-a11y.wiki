@@ -1,5 +1,5 @@
 not every notebook document has the same veracity. 
-notebook's _MAY_ carry execution state with them that provide information to consumer's about the quality of computational content.
+notebook's _MAY_ carry execution state with them that provide information to consumer's about the quality of computational content. state provides resolve to the important question: "should this document compute?"
 
 the lowest potential of a notebook has no executed cells. all of the [cell execution counts] are `None`. in this state, effectively the notebook is a markdown document encoded in data structured. unexecuted code blocks default to monospace text representations and may add syntax highlighting (that is ideally accessible).
 
