@@ -4,6 +4,10 @@ this document highlights resting state for each of the common cell components an
 a unique perspective of `nbconvert-a11y` is that every every cell is treated as a cell,
 and the cell type determines the visual, audible, and tactile features of the cell object.
 
+## cell form
+
+some of the most appropriate semantic elements for notebook components are form elements. for this reason, we represent each cell as `form`.
+
 ## cell number
 
 > by default, the cell number is shown as a label for the entire cell.
