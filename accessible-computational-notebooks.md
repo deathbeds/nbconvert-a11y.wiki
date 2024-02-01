@@ -4,7 +4,7 @@ first and foremost, notebooks are literacy tools that advance both reading and w
 
 the `nbconvert-a11y` spun out of the notebooks for all project. these projects are successful because the design decisions begin with accessibility and include affected disabled people. the dual mission of literacy and accessibility provide non-technical constraints to answer our technical questions. this is good because technology rarely fixes technology.
 
-we view literacy acquisition through the lens of technical disability. within a discipline, not knowing or lacking language is a technical disability and learning is a therapy. we must learn to discover information about people, places, and things; further, we learn acquire language through a community culture to ask better questions. literacy journeys begin with a need for access and, more generally, accessibility. these are the motivations for accessible html authoring practices for computational notebooks. this is where the literacy journey will begin for most abled and disabled people. 
+we view literacy acquisition through the lens of technical disability. within a discipline, not knowing or lacking language is a technical disability and learning is a therapy. we must learn to discover information about people, places, and things; further, we acquire language through community culture learning to ask better questions and gain more knowledge. literacy journeys begin with a need for access and, more generally, accessibility. these are the motivations for accessible HTML authoring practices for computational notebooks. this is where the literacy journey will begin for most people. 
 
 ## accessible reference implementation
 
