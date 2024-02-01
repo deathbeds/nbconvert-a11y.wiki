@@ -21,7 +21,36 @@ a ARIA first rule design creates a reference implementation that relies on seman
 
 ARIA first principles encourage use semantic html elements to achieve the most assistive experiences for disabled users. this requires use to think about the meaning of each components and mapping it to an html standard.
 
-### ARIA second rule reference implementation
+currently, there are 4 templates with different DOM structures that in turn provide different cell navigation approaches with assistive technology:
+
+1. landmark navigation
+2. list navigation
+3. table navigation
+4. presentation navigation
+
+the constrained Interactive Design Language for the semantic html specification does not allow for semantics to be changed from landmark to list semantics. in other words, these templates isolate specific navigation approaches and cannot be used in the same interface.
+
+#### landmark navigation
+
+in landmark navigation, all cells have an `aria-labelledby` attribute and `role=region`. landmarks are exposed to screen readers as ways to navigate a document. landmark semantics make sense for notebook cells because they are often referenced as landmarks (eg "the first cell", "markdown cell 3", "the last cell"). assistive technology users may prefer this approach or just be more familiar with. 
+
+our template adds landmarks for table of contents, header, and footer. together the cells and the application will create a lot of landmarks, especially in a long notebook. this goes against accessibility  recommendations to reduce the number of landmarks on the page.
+
+> Don't add too many landmarks to a page. Too many landmarks can make navigation more difficult and confusing.
+
+>> [htmlhell](https://www.htmhell.dev/tips/landmarks/)
+
+#### list navigation
+
+list navigation is an approach to reduce the number of landmarks. list navigation represents cells as an order list. specifically for jupyter notebooks, these semantics make sense because ARE ordered. 
+
+with list navigation, screen reader users can navigation by list items which provides more fine grained control that the landmark representation.
+
+#### presentation navigation
+
+presentation navigation is the null test. it removes any screen reader affordances to define the floor for accessibility.
+
+### table navigation and the ARIA second rule reference implementation
 
 the ARIA first rule implementation designate the potential screen reader conformations a computational notebook may have. these implementations have semantic constraints that make it impossible to create multiple screen reader experiences in the same document.
 
