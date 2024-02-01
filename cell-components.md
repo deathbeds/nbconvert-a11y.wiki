@@ -14,6 +14,8 @@ some of the most appropriate semantic elements for notebook components are form 
 
 the cell number is the ordinal number in the sequence of cells. users will NOT change this value manually therefore it is NOT a form element. the best semantics for a the cell number are either an `a`nchor tag or a `label`.
 
+the need for cell number begins with their role as critical landmarks in the discussion of notebook content. the original notebook representations only provided implicit visual navigation for cell number. assistive technology users should be exposed to the cell number, and when we make they number audible we'll need to provide an explicit cell number. further, the cell number helps avoid duplicate aria labels that would fail audits.
+
 ## cell type
 
 > by default, the cell type component is hidden, but the cell type is visually apparent and audibly announced. 
