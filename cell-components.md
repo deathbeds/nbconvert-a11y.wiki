@@ -6,7 +6,9 @@ and the cell type determines the visual, audible, and tactile features of the ce
 
 ## cell form
 
-cells as forms opens the vocabulary of semantics that we can apply to notebook components. this is one of the most novel perspectives of this work is the representations of notebook components as form elements. nearly all notebook interfaces rely on frameworks to support hyper-interactive applications. in using frameworks, it is very easy to neglect accessibility best practices for the sake of speed and precision. these are the anti-patterns that this work is fighting again.
+cells as forms opens the vocabulary of semantics that we can apply to notebook components. this is one of the most novel perspectives of this work is the representations of notebook components as form elements. nearly all notebook interfaces rely on frameworks to support hyper-interactive applications. [frameworks make it is very easy to ignore accessibility](https://ericwbailey.website/published/modern-health-frameworks-performance-and-harm/) best practices for the sake of speed and precision. these are the anti-patterns that this work is fighting again.
+
+> as of 2024/2/1, the `form`s have only been used for readonly cases. it becomes possible to imagine progressive implementations that can handle the form submission of cells to a kernel. the accessible substrate for reading matures into an interactive experiences. with minor funding, reference implementations for the interactive experience can be developed to test and design the assistive interactive experiences with features like `aria-live`.
 
 ## cell number
 
@@ -43,6 +45,8 @@ cell metadata is held in a `dialog`.
 ## cell outputs
 
 > by default, cell outputs are shown for code cells containing more than one or more outputs and the number of outputs is always verbally announced.
+
+the cell outputs are ripe for development and testing of assistive experiences. outputs permit ANY hypermedia. our `nbconvert-a11y` implementation should try to provide as much accessibility, semantics, and context as possible.
 
 ## cell execution count
 
