@@ -6,7 +6,7 @@ and the cell type determines the visual, audible, and tactile features of the ce
 
 ## cell form
 
-some of the most appropriate semantic elements for notebook components are form elements. for this reason, we represent each cell as `form`.
+cells as forms opens the vocabulary of semantics that we can apply to notebook components. this is one of the most novel perspectives of this work is the representations of notebook components as form elements. nearly all notebook interfaces rely on frameworks to support hyper-interactive applications. in using frameworks, it is very easy to neglect accessibility best practices for the sake of speed and precision. these are the anti-patterns that this work is fighting again.
 
 ## cell number
 
@@ -49,3 +49,5 @@ cell metadata is held in a `dialog`.
 > by default, cell execution counts are shown for executed code cells
 
 ## cell attachments
+
+TODO
