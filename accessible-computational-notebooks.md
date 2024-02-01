@@ -60,8 +60,31 @@ the [ARIA second rule](https://www.w3.org/TR/using-aria/#secondrule) says:
 
 our second rule implementations uses a `table` to represent the data structure of the notebook document. further, ARIA semantics are modified to create multiple screen reader experience sin the same document. this approach make flagship `nbconvert-a11y` templates the most flexible accessible html renderings. this approach allows us to roll each of the first principle assistive experiences into a single implementation; so we can choose a screen reader navigation technique or make it configurable for users. 
 
+## perceivable, operable, understandable, robust, flexible, assistive, and compromising
+
+web content accessibility guidelines are the bare minimum for assistive literacy experiences. restricting development and design to these limited guidelines will not provide equity or equality to assistive technology users. we look outside of WCAG and find accessibility frameworks that do help us imagine what equitable experiences are:
+
+1. [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
+1. [Chartability and POUR-CAF principles](https://github.com/Chartability/POUR-CAF)
+1. [Command Line Programs for the Blind](http://www.eklhad.net/philosophy.html)
+
+computational notebooks are a data visualization; hell they are data visualizations contain data visualizations. turtles all the way down.
+
 ## notebook inaccessibility
 
 computational notebooks serve as a containers narrative and code, but more generally they contain collections of hypermedia and hypertext. the generous ability to include any hypermedia from any vendor means that inaccessibility is inevitable especially when we rely on inaccessible upstreams. notebooks take on all the inaccessibilities an author chooses which is why is critical that the baseline notebook interface be accessible. our accessible baseline allows to measure inaccessibility; this work produces awareness for upstream accessibility and reference implementations for the expected experiences. 
+
+## notebook literature and references
+
+
+* [The Story in the Notebook: Exploratory Data Science using a Literate Programming Tool](https://marybethkery.com/projects/Verdant/Kery-The-Story-in-the-Notebook-Exploratory-Data-Science-using-a-Literate-Programming-Tool.pdf)
+* [Mapping the Landscape of Literate Computing](https://pure.au.dk/ws/files/173226224/PPIG_2019_camera_ready.pdf)
+* [Exploration and Explanation in Computational Notebooks](https://adamrule.com/files/papers/chi_2018_computational_notebooks_camera_ready.pdf)
+
+prior design studies about notebooks neglected accessibility in their surveys. the links below are accessibility specific references.
+
+* [Astronomy Notebooks for All](https://iota-school.github.io/notebooks-for-all/)
+* [Notably Inaccessible](https://arxiv.org/abs/2308.03241)
+* [JupyterLab Audit](https://github.com/jupyterlab/jupyterlab/issues/9399) [Jupyter Notebook Audit](https://github.com/jupyter/notebook/issues/6800)
 
 [jupyter notebook format]: #
