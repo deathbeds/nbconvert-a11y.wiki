@@ -8,16 +8,28 @@ we view literacy acquisition through the lens of technical disability. within a 
 
 ## accessible reference implementation
 
-[ARIA practice guides](APG) are _tentative_ best practices for developing common components.
-APG will be a beacon for the choices we choosing the proper semantics to present a notebook to assistive technology.
+[ARIA practice guides](APG) are _developing_ best practices for developing common components.
+APG will be a beacon for the choices we choosing the proper semantics to present a notebook to assistive technology. 
 
 ### first principle reference implementations
 
+the [first rule of ARIA](https://www.w3.org/TR/using-aria/#firstrule) is:
+
+> If you can use a native HTML element [[HTML51](https://www.w3.org/TR/using-aria/#bib-html51)] or attribute with the semantics and behavior you require already built in, instead of re-purposing an element and adding an ARIA role, state or property to make it accessible, then do so.
+
+a ARIA first rule design creates a reference implementation that relies on semantic web tags along with ARIA properties and roles to create a unstyled accessible implementation. this may not be the production implementation, but the effort in devising an ARIA first rule design will inform more complicated and styled interfaces.
+
 ARIA first principles encourage use semantic html elements to achieve the most assistive experiences for disabled users. this requires use to think about the meaning of each components and mapping it to an html standard.
 
-### second principle reference implementation
+### ARIA second rule reference implementation
 
-the flagship `nbconvert-a11y` templates is the most flexible accessible html rendering that uses a `table` element to present the notebook in the context of its structured data. this approach allows us to achieve each of the first principle assistive experiences into a single implementation.
+the ARIA first rule implementation designate the potential screen reader conformations a computational notebook may have. these implementations have semantic constraints that make it impossible to create multiple screen reader experiences in the same document.
+
+the [ARIA second rule](https://www.w3.org/TR/using-aria/#secondrule) says:
+
+> Do not change native semantics, unless you really have to.
+
+our second rule implementations uses a `table` to represent the data structure of the notebook document. further, ARIA semantics are modified to create multiple screen reader experience sin the same document. this approach make flagship `nbconvert-a11y` templates the most flexible accessible html renderings. this approach allows us to roll each of the first principle assistive experiences into a single implementation; so we can choose a screen reader navigation technique or make it configurable for users. 
 
 ## notebook inaccessibility
 
