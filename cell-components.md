@@ -46,6 +46,12 @@ markdown cells do NOT show the cell source rather they present an html rendering
 
 cell metadata is held in a `dialog`.
 
+### enriching assistiveness with metadata and computed features
+
+the cell metadata allows vendor to encode data about computational or rendering into the cell. there are properties like execution start and end that may be encoded. 
+
+lines of code is common qualitative form. the visual gestalt allows viewers to navigate based on the shape of the code. these features are not propagated audibly, but should be.
+
 ## cell outputs
 
 > by default, cell outputs are shown for code cells containing more than one or more outputs and the number of outputs is always verbally announced.
