@@ -10,6 +10,10 @@ cells as forms opens the vocabulary of semantics that we can apply to notebook c
 
 > as of 2024/2/1, the `form`s have only been used for readonly cases. it becomes possible to imagine progressive implementations that can handle the form submission of cells to a kernel. the accessible substrate for reading matures into an interactive experiences. with minor funding, reference implementations for the interactive experience can be developed to test and design the assistive interactive experiences with features like `aria-live`.
 
+another advantage of `form` elements is relationships can be made with other elements to ultimately capture a directed graph of notebook components. we use the `for` and `form` properties extensively because `form` elements cannot nest inside `form` elements. this deconstructed form approach is flexible for the situation that we have have `form`s in outputs.
+
+further the `document.forms` object provides a new way to access and execute cells. previously cells were referenced relative to dom nodes and bespoke events update the UI. now it is possible to access forms directly creating a novel referencing for notebooks cells independent of their notebook container.
+
 ## cell number
 
 > by default, the cell number is shown as a label for the entire cell.
