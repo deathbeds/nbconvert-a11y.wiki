@@ -11,6 +11,8 @@ the notebook as a form gives access to more semantic html5 elements to describe 
 
 ## notebook schema
 
+one of the reasons that jupyter notebooks is their stable file format that allows for larger services like Github and Gitlab to reliably render these documents. the schema describes the structures and properties of a notebook. helpful information is encoded in the schema and the `nbconvert-a11y` implementation is the first to include in the the user interface as a help feature.
+
 ## notebook settings
 
 notebooks are malleable documents that vacillate from reading to writing mode, or browse to focus mode in screen reader parlance. changes to the interface require user facing components that must be accessible.
