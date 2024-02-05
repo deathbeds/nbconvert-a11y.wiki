@@ -1,6 +1,6 @@
-`nbconvert-a11y` establishes a WIP accessible baseline for the html representation of computational notebooks, more specifically documents complying with the [jupyter notebook format]. accessible practices for notebooks are important to understand because they are increasingly common portals for computational literacy practices in education and business. unfortunately for assistive technology users, the adoption of computational notebooks has continued undeterred without any accessibility foundations. consequently, all notebooks have inaccessibility that limit the quality of the notebook experience for assistive technology users, they do not benefit from the same literacy gains. in general, notebook interfaces are accessibility anti-patterns and this thorough exploration of notebook accessibility brings long needed redress.
+`nbconvert-a11y` establishes a work in progress towards  accessible baselines for the html representation of computational notebooks, more specifically documents complying with the [jupyter notebook format]. accessibility practices for notebooks have historically been ignored. we must design these interfaces to be accessible because they are increasingly common portals for computational literacy practices in education and business. unfortunately for assistive technology users, the adoption of computational notebooks has continued undeterred without any accessibility foundations. now, all notebooks have inaccessibility that limit the quality of the notebook experience for assistive technology users, they do not benefit from the same literacy gains. in general, notebook interfaces are accessibility anti-patterns and this thorough exploration of notebook accessibility brings long needed redress.
 
-first and foremost, notebooks are literacy tools that advance both reading and writing skills. historically, notebook development has been focused on sub-second interactive features (eg code completion, reactive interfaces, interactive visualization), and this disproportionate interest in interactivity belies the enduring qualities of the notebook that ensure future access.  the neglected  development into the reading qualities of the same document. we can see varying opinions for html notebooks in sphinx or mkdocs documentation, but, again, accessibility requires retrofitting. experienced notebook users can attest to gaining literacy through the repeated work of interactive computing, but the lack of accessibility considerations means that this experience is limited to abled users. disabled users are required to use a variety of bespoke tools, these niche tools tend to lack the :eyes: to make enough bugs shallow. popular upstreams need to integrate accessible developer experiences otherwise disabled people cannot share the same cooperative benefit of open source. inaccessibility is harmful.
+first and foremost, notebooks are literacy tools that advance both reading and writing skills. a lot notebook development has focused on hyper-interactive features (eg code completion, reactive interfaces, interactive visualization), and this disproportionate interest in interactivity belies the enduring qualities of the notebook that ensure future access.  the neglected  development into the reading qualities of the same document. we can see varying opinions for html notebooks in sphinx or mkdocs documentation, but, again, accessibility requires retrofitting. experienced notebook users can attest to gaining literacy through the repeated work of interactive computing, but the lack of accessibility considerations means that this experience is limited to abled users. disabled users are required to use a variety of bespoke tools, these niche tools tend to lack the :eyes: to make enough bugs shallow. popular upstreams need to integrate accessible developer experiences otherwise disabled people cannot share the same cooperative benefit of open source. inaccessibility is harmful.
 
 the `nbconvert-a11y` spun out of the [notebooks for all] project. these projects are successful because the design decisions begin with accessibility and include affected disabled people. the dual mission of literacy and accessibility provide non-technical constraints to answer our technical questions. this is good because technology rarely fixes technology.
 
@@ -9,7 +9,9 @@ this project makes accessibility a foremost priority. so much so that we view li
 ## accessible reference implementation
 
 [ARIA practice guides](APG) are _developing_ best practices for developing common components.
-APG will be a beacon for the choices we choosing the proper semantics to present a notebook to assistive technology. 
+APG will be a beacon for the choices we choosing the proper semantics to present a notebook to assistive technology.
+
+html is our matter when we create accessible experiments. designing reference implementations is a subtractive process to find the minimum html, css, and javascript required to describe an interface while satisfying automated testing constraints defined by the WHATWG living html spec and web content accessibility guidelines. 
 
 ### first principle reference implementations
 
@@ -50,7 +52,28 @@ with list navigation, screen reader users can navigation by list items which pro
 
 presentation navigation is the null test. it removes any screen reader affordances to define the floor for accessibility.
 
-### table navigation and the ARIA second rule reference implementation
+### perceivable, operable, understandable, robust, flexible, assistive, and compromising
+
+web content accessibility guidelines are the bare minimum for assistive literacy experiences. restricting development and design to these limited guidelines will not provide equity or even equality to assistive technology users. we must look outside of WCAG and find accessibility frameworks that do help us imagine what equitable experiences are:
+
+1. [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
+1. [Chartability and POUR-CAF principles](https://github.com/Chartability/POUR-CAF)
+1. [Command Line Programs for the Blind](http://www.eklhad.net/philosophy.html)
+
+computational notebooks are a data visualization; hell they are data visualizations contain data visualizations. turtles all the way down.
+
+### table navigation and the ARIA second rule reference 
+
+there are a lot of reasons to consider a notebook to be a table of cells with metadata:
+
+1. the schema strictly defines notebook cells as a columnar data structure
+2. a critical compromising (understandable, yet robust) failure of data visualization is not providing a table. 
+
+  <!--cite this better-->
+
+  > Description: A table must be provided that contains a human-readable version of the data the chart is based on. This may be excluded if the chart title, summary, context, or annotations are sufficient at conveying all relevant information contained in the chart.
+  >> [No table (critical)](https://github.com/Chartability/POUR-CAF?tab=readme-ov-file#no-table-critical)
+3. [<q>Tables are not pictures of data: they are catalogues of data to be perused, parsed, referenced and interrogated.</q>](https://alistapart.com/article/web-typography-tables/)
 
 the ARIA first rule implementation designate the potential screen reader conformations a computational notebook may have. these implementations have semantic constraints that make it impossible to create multiple screen reader experiences in the same document.
 
@@ -59,16 +82,6 @@ the [ARIA second rule](https://www.w3.org/TR/using-aria/#secondrule) says:
 > Do not change native semantics, unless you really have to.
 
 our second rule implementations uses a `table` to represent the data structure of the notebook document. further, ARIA semantics are modified to create multiple screen reader experience sin the same document. this approach make flagship `nbconvert-a11y` templates the most flexible accessible html renderings. this approach allows us to roll each of the first principle assistive experiences into a single implementation; so we can choose a screen reader navigation technique or make it configurable for users. 
-
-## perceivable, operable, understandable, robust, flexible, assistive, and compromising
-
-web content accessibility guidelines are the bare minimum for assistive literacy experiences. restricting development and design to these limited guidelines will not provide equity or equality to assistive technology users. we look outside of WCAG and find accessibility frameworks that do help us imagine what equitable experiences are:
-
-1. [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
-1. [Chartability and POUR-CAF principles](https://github.com/Chartability/POUR-CAF)
-1. [Command Line Programs for the Blind](http://www.eklhad.net/philosophy.html)
-
-computational notebooks are a data visualization; hell they are data visualizations contain data visualizations. turtles all the way down.
 
 ## notebook inaccessibility
 
