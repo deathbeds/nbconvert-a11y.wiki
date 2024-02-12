@@ -5,9 +5,17 @@ notebook cells are complex that have multiple properties and constraints. this d
 one of the ways we achieve our goal of an accessible notebook is to approach the document as a readonly form.
 the notebook as a form gives access to more semantic html5 elements to describe the notebook components.
 
-## noteboook cells
+## notebook cells
+
+notebook cells are arrays of properties describing input/output pairs of interactive compute.
+one of the goals of an assistive design will maintain the data semantics.
+it should be possible to recover the original document from the resting dom state.
 
 ## notebook metadata
+
+notebook metadata exists to describe states of literate programs that contain narrative and code. the metadata describes the presentation of the content and the computational conditions that code is executed in.
+
+the current schema assumes a single kernel for an entire notebook. there is on going work to introduce multiple kernels into the notebook and that would require the kernelspec information to exist in the cell metadata instead of the notebook metadata. the notebook metadata will contain the primary kernel information if there is one.
 
 ## notebook schema
 
