@@ -19,7 +19,7 @@ notebooks are malleable documents that vacillate from reading to writing mode, o
 
 ## notebook activity log live region
 
-all users should know when things in the document. [toast is not the hit](https://www.scottohara.me/blog/2019/07/08/a-toast-to-a11y-toasts.html). aria live is a standard for notifying assistive technologies of changes in document state. 
+all users should know when things in the document. [toast is not the hit](https://www.scottohara.me/blog/2019/07/08/a-toast-to-a11y-toasts.html). aria live is a standard for notifying assistive technologies of changes in document state. it is worth noting that adrian roselli provides similar functionality in his [sortable table headers post](https://adrianroselli.com/2021/04/sortable-table-columns.html) wherein he adds for functionality for the aria live region severity.
 
 a html representation of a notebook is interactive in reading mode even when code cells and outputs remain static. the representation of the document is malleable through html, css, and javascript standards which allows the content to adapt to various physical and cognitive needs. the activity log feature was added to the notebook application to notify assistive technology of changes to user interface using the aria live standard. this addition is being adopted by [JupyterLab to begin exposing aria live confirmations](https://github.com/jupyterlab/jupyterlab/pull/15048). 
 
