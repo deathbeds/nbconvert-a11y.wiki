@@ -6,6 +6,20 @@ the `nbconvert-a11y` spun out of the [notebooks for all] project. these projects
 
 this project makes accessibility a foremost priority. so much so that we view literacy acquisition through the lens of technical disability, and, as a result, demanding equitable accessible experiences. within a discipline, not knowing or lacking language is a manufactured technical disability and filling this lack requires assistive technologies. we must learn to discover information about people, places, and things; further, we acquire language through community culture learning to ask better questions and gain more knowledge. literacy journeys begin with a need for access and, more generally, accessibility. these are the motivations for accessible HTML authoring practices for computational notebooks. this is where the literacy journey will begin for most people. 
 
+## accessibility standards and recommendations
+
+we are effect by most aspects of the [web accessibility initiatives](https://www.w3.org/WAI/standards-guidelines/) when we deal in literacy; specifically:
+
+1. [web content accessibility guidelines](https://www.w3.org/WAI/standards-guidelines/#wcag2)
+1. [accessible rich internet applications](https://www.w3.org/WAI/standards-guidelines/#aria)
+1. [mobile accessibility](https://www.w3.org/WAI/standards-guidelines/mobile/)
+1. [cognitive accessibility](https://www.w3.org/WAI/cognitive/)
+1. [WAI-Adapt](https://www.w3.org/WAI/adapt/) personalized content
+1. [authoring tool accessibility guidelines](https://www.w3.org/WAI/standards-guidelines/#atag)
+1. [collaboration tools accessibility user requirements](https://www.w3.org/TR/ctaur/)
+
+there are further aspects like accessible audio/video, evaluation, and pronunciation. it will require several aligned groups to cover all these aspects of accessibility.
+
 ## accessible reference implementation
 
 [ARIA practice guides](APG) are _developing_ best practices for developing common components.
