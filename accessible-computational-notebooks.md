@@ -1,6 +1,6 @@
-## accessibility standards and recommendations
-
 accessibility addresses a broad range of technical disabilities, in fact, the extent these design spaces are so sprawling that all our visitors lived experiences are included. when we design for all these folks we must hold with tradition by considering what our work looks like, and assistive designs augment the throughput of sense data relating what our work, our science, sounds and feels like. these axes include swatches of assistive technologies like screen readers, braille displays, keyboard navigation, mobile devices, <abbr title="Augmentative and Alternative Communication">AAC</abbr>, and, looking further, a future of bespoke accessibility solutions made from open hardware and software.
+
+## accessibility standards and recommendations
 
 the expanse our of design constraints means we need to remain as close to vetted standards are possible. 
 most of them originating from the alphabet soup of the [<abbr title="web accessibility initiatives">WAI</abbr>](https://www.w3.org/WAI/standards-guidelines/).
