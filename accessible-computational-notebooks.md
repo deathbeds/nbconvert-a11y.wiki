@@ -25,6 +25,14 @@ there are further aspects like accessible audio/video, evaluation, and pronuncia
 
 most often accessibility design falls under the purview of WCAG, we can design and use techniques that are suggested. however, the use of notebooks in scientific practices often means that we are working outside these accessibility standards. external principles like [POUR-CAF]() extend WCAG to consider heuristics for accessible data experiences.
 
+### accessibility and style sheets
+
+the predictable structure of the notebooks pairs well with css features.
+we'll need to make decisions on css that are accessible.
+
+the goal of this implementation is end user configuration, and css is a lower friction way to give visitors control of their experience.
+some design decisions we make will become [css interfaces](https://ericwbailey.website/published/your-css-is-an-interface/) that to configure experiences.
+
 ## accessible reference implementation
 
 [ARIA practice guides](APG) are _developing_ best practices for developing common components.
