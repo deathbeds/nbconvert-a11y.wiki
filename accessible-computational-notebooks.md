@@ -19,6 +19,12 @@ there are further aspects like accessible mobile, audio/video, evaluation, and p
 
 most often accessibility design falls under the purview of WCAG, we can design and use techniques that are suggested. however, the use of notebooks in scientific practices often means that we are working outside these accessibility standards. external principles like [POUR-CAF]() extend WCAG to consider heuristics for accessible data experiences.
 
+empathizing with lived experiences will help any accessibility or assistive technology designer.  the art of lived experiences through books, essays, and videos:
+
+* [Command Line Programs for the Blind](http://www.eklhad.net/philosophy.html)
+* [Disability Visibility](https://disabilityvisibilityproject.com/)
+* https://stevesaylor.net/
+
 ### accessibility and style sheets
 
 the predictable structure of the notebooks pairs well with css features.
