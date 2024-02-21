@@ -1,10 +1,10 @@
 ## accessibility standards and recommendations
 
-accessibility addresses a broad range of technical disabilities, in fact, the extent these design spaces are so sprawling that all our visitors lived experiences our included. our accessible design must hold with tradition by considering what our work looks like,
-and an assistive design requires further superposition of sense data to what our work, our science, sounds and feels like.
+accessibility addresses a broad range of technical disabilities, in fact, the extent these design spaces are so sprawling that all our visitors lived experiences are included. when we design for all these folks we must hold with tradition by considering what our work looks like, and assistive designs augment the throughput of sense data relating what our work, our science, sounds and feels like. these axes include swatches of assistive technologies like screen readers, braille displays, keyboard navigation, mobile devices, <abbr title="Augmentative and Alternative Communication">AAC</abbr>, and, looking further, a future of bespoke accessibility solutions made from open hardware and software.
 
-a lot of our digital accessibility work falls back to [<abbr title="web accessibility initiatives">WAI</abbr>](https://www.w3.org/WAI/standards-guidelines/) alphabet soup. 
-[<abbr title="web content accessibility guidelines">WCAG</abbr>](https://www.w3.org/WAI/standards-guidelines/#wcag2) that define failure criteria for inaccessible experiences, designing for WCAG means design non-inaccessible experiences. we need to look further for truly assistive technologies for the literacy machines we refer to as a computational notebooks. beyond WCAG, we'll consider
+the expanse our of design constraints means we need to remain as close to vetted standards are possible. 
+most of them originating from the alphabet soup of the [<abbr title="web accessibility initiatives">WAI</abbr>](https://www.w3.org/WAI/standards-guidelines/).
+the first stop in our standards journey [<abbr title="web content accessibility guidelines">WCAG</abbr>](https://www.w3.org/WAI/standards-guidelines/#wcag2) that define failure criteria for inaccessible experiences, designing for WCAG means design non-inaccessible experiences. we need to look further for truly assistive technologies for the literacy machines we refer to as a computational notebooks. beyond WCAG, we'll consider
 
 1. [<abbr title="accessible rich internet applications">ARIA</abbr>](https://www.w3.org/WAI/standards-guidelines/#aria)
 1. [<abbr title="cognitive accessibility">COGA</abbr>](https://www.w3.org/WAI/cognitive/)
@@ -16,6 +16,7 @@ there are further aspects like accessible mobile, audio/video, evaluation, and p
 
 * [game accessibility guidelines](https://gameaccessibilityguidelines.com/)
 * [chartability POUR-CAF principles](https://github.com/Chartability/POUR-CAF)
+* [WHATWG living html standard](https://html.spec.whatwg.org/)
 
 most often accessibility design falls under the purview of WCAG, we can design and use techniques that are suggested. however, the use of notebooks in scientific practices often means that we are working outside these accessibility standards. external principles like [POUR-CAF]() extend WCAG to consider heuristics for accessible data experiences.
 
