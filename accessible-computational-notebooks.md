@@ -1,4 +1,4 @@
-accessibility addresses a broad range of technical disabilities, in fact, the extent of these design spaces are so sprawling that __all__ our visitors lived experiences are included. when we design for all these folks we must hold with tradition by considering what our work looks like, and assistive designs augment the throughput of sense data relating what our work, our science, sounds and feels like. these axes include swatches of assistive technologies like screen readers, braille displays, keyboard navigation, mobile devices, <abbr title="Augmentative and Alternative Communication">AAC</abbr>, and, looking further, a future of bespoke accessibility solutions made from open hardware and software.
+accessibility addresses a broad range of technical disabilities, in fact, the extent of these design spaces are so sprawling that __all__ our visitors lived experiences are included. when we design for all these folks we must hold with tradition by considering our work's visual appearance. and, we go further to co-develop assistive designs that augment the throughput of sense data relating what our work, our science, sounds and feels like. these axes include swatches of assistive technologies like screen readers, braille displays, keyboard navigation, mobile devices, <abbr title="Augmentative and Alternative Communication">AAC</abbr>, and, looking further, a future of bespoke accessibility solutions made from open hardware and software.
 
 ## accessibility standards and recommendations
 
@@ -39,7 +39,7 @@ some design decisions we make will become [css interfaces](https://ericwbailey.w
 [ARIA practice guides](APG) are _developing_ best practices for developing common components.
 APG will be a beacon for the choices we choosing the proper semantics to present a notebook to assistive technology.
 
-html is our matter when we create accessible experiments. designing reference implementations is a subtractive process to find the minimum html, css, and javascript required to describe an interface while satisfying automated testing constraints defined by the WHATWG living html spec and web content accessibility guidelines. 
+html is our matter when we create accessible experiences. designing reference implementations is a subtractive process to find the minimum html, css, and javascript required to describe an interface while satisfying automated testing constraints defined by the WHATWG living html spec and web content accessibility guidelines. 
 
 ### first principle reference implementations
 
